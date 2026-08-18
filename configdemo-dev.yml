@@ -1,5 +1,5 @@
 build:
-  id: 10101010
-  version: 1000.2.3
-  name: "Dev-Git-Production-Build"
-  type: "Git Development Build"
+  id: 2020200202
+  version: 2000.2.3
+  name: "Prod-Git-Production-Build"
+  type: "Git Prod Development Build"
